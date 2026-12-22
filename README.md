@@ -17,7 +17,7 @@ A two-page Power BI dashboard for **Travel & Expense** reporting: how much the c
 | **Overview** | How much do we spend, where, and how fast are reports submitted and paid? |
 | **Exceptions** | Which expenses break the policy, and who should we follow up with first? |
 
-Both pages filter by **Department**, and the Overview page also filters by **Trip Month**. A **Clear filters** button resets the slicers.
+Both pages filter by **Department** and **Trip Month**. A **Clear filters** button resets the slicers.
 
 ---
 
